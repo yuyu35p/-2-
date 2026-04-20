@@ -1,0 +1,3 @@
+C:\Users\SeruNeko\Desktop\ゲームプログラミングⅢ(学生配布)\External\DirectXTex\Bin\Desktop_2022\x64\Debug\DirectXTex.lib
+C:\Users\2250253\Desktop\ゲームプログラミングⅢ_B\ゲームプログラミングⅢ(学生配布)\External\DirectXTex\Bin\Desktop_2022\x64\Debug\DirectXTex.lib
+C:\Users\2250253\Desktop\個人で制作用\3D基板\ゲームプログラミングⅢ(学生配布)\External\DirectXTex\Bin\Desktop_2022\x64\Debug\DirectXTex.lib
