@@ -74,4 +74,6 @@ private:
 
 	int jumpCount = 0;
 	int jumpLimit = 2;
+
+	float mansis = 9;
 };
